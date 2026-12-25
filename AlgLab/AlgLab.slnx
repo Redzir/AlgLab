@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../DynamicArrayLab/DynamicArrayLab.vcxproj" Id="2edac23b-635b-404e-8d6b-8f76e78cbe42" />
+  <Project Path="../Hammurabi/Hammurabi.vcxproj" Id="de19b18c-476c-4ac4-b3c8-2b5218e9acb3" />
+  <Project Path="../MemoryManagerLab/MemoryManagerLab.vcxproj" Id="110465fe-175b-47dd-8d23-a5f4fa1afb7e" />
+  <Project Path="../SortLab/SortLab.vcxproj" Id="ac38144f-67ca-4163-873d-0b1bf079d0e4" />
+  <Project Path="AlgLab.vcxproj" Id="a6d03749-7368-446d-8f2a-1e32a489145e" />
+</Solution>

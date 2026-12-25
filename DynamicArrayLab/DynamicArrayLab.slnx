@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DynamicArrayLab.vcxproj" Id="2edac23b-635b-404e-8d6b-8f76e78cbe42" />
+</Solution>
